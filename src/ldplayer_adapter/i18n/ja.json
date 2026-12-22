@@ -12,5 +12,6 @@
   "plugins.ldplayer_adapter.game.config.info.stable_mode.label": "安定動作設定を自動適用",
   "plugins.ldplayer_adapter.game.config.info.stable_mode.tip": "タスク開始時と、待機中のインスタンスを手動で起動する前および終了した後に、高フレームレート、垂直同期、FPS 表示、自動回転を無効にします。この設定をオフにしても元には戻りません。",
   "plugins.ldplayer_adapter.game.config.info.config_guard.label": "インスタンス設定を自動復元",
-  "plugins.ldplayer_adapter.game.config.info.config_guard.tip": "タスク開始時と、待機中のインスタンスを手動で起動する前および終了した後に、保存済みの解像度、DPI、CPU、メモリ、フレームレートを復元します。未保存の項目は変更しません。"
+  "plugins.ldplayer_adapter.game.config.info.config_guard.tip": "タスク開始時と、待機中のインスタンスを手動で起動する前および終了した後に、保存済みの解像度、DPI、CPU、メモリ、フレームレートを復元します。未保存の項目は変更しません。",
+  "plugins.ldplayer_adapter.game.config.creation.name.tip": "新しいインスタンスの名前"
 }

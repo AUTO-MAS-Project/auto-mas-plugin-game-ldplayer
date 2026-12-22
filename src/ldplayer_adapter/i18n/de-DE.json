@@ -12,5 +12,6 @@
   "plugins.ldplayer_adapter.game.config.info.stable_mode.label": "Stabilitätseinstellungen anwenden",
   "plugins.ldplayer_adapter.game.config.info.stable_mode.tip": "Deaktiviert hohe Bildrate, VSync, FPS-Anzeige und automatische Drehung bei Aufgabenbeginn, vor dem manuellen Start einer freien Instanz und nach dem Beenden. Beim Ausschalten bleiben die Änderungen erhalten.",
   "plugins.ldplayer_adapter.game.config.info.config_guard.label": "Instanzeinstellungen wiederherstellen",
-  "plugins.ldplayer_adapter.game.config.info.config_guard.tip": "Stellt gespeicherte Werte für Auflösung, DPI, CPU, RAM und Bildrate bei Aufgabenbeginn, vor dem manuellen Start einer freien Instanz und nach dem Beenden wieder her. Andere Werte bleiben unverändert."
+  "plugins.ldplayer_adapter.game.config.info.config_guard.tip": "Stellt gespeicherte Werte für Auflösung, DPI, CPU, RAM und Bildrate bei Aufgabenbeginn, vor dem manuellen Start einer freien Instanz und nach dem Beenden wieder her. Andere Werte bleiben unverändert.",
+  "plugins.ldplayer_adapter.game.config.creation.name.tip": "Name der neuen Instanz"
 }

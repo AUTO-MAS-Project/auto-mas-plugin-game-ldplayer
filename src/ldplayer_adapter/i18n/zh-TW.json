@@ -12,5 +12,6 @@
   "plugins.ldplayer_adapter.game.config.info.stable_mode.label": "自動套用穩定設定",
   "plugins.ldplayer_adapter.game.config.info.stable_mode.tip": "託管開始使用執行個體時，以及手動啟動閒置執行個體前和關閉後，自動關閉高幀率、垂直同步、幀率顯示和自動旋轉。停用此選項不會還原原本的設定。",
   "plugins.ldplayer_adapter.game.config.info.config_guard.label": "自動還原執行個體設定",
-  "plugins.ldplayer_adapter.game.config.info.config_guard.tip": "託管開始時，以及手動啟動閒置執行個體前和關閉後，還原已儲存的解析度、DPI、CPU、記憶體和幀率。未記錄的項目保持不變。"
+  "plugins.ldplayer_adapter.game.config.info.config_guard.tip": "託管開始時，以及手動啟動閒置執行個體前和關閉後，還原已儲存的解析度、DPI、CPU、記憶體和幀率。未記錄的項目保持不變。",
+  "plugins.ldplayer_adapter.game.config.creation.name.tip": "新執行個體的名稱"
 }

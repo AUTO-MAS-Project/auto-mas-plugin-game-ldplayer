@@ -12,5 +12,6 @@
   "plugins.ldplayer_adapter.game.config.info.stable_mode.label": "自动应用稳定设置",
   "plugins.ldplayer_adapter.game.config.info.stable_mode.tip": "托管任务开始使用实例时，自动关闭高帧率、垂直同步、帧率显示和自动旋转。在游戏管理中手动启动空闲实例前、关闭后也会执行。关闭此项不会还原原有设置。",
   "plugins.ldplayer_adapter.game.config.info.config_guard.label": "自动恢复实例设置",
-  "plugins.ldplayer_adapter.game.config.info.config_guard.tip": "托管任务开始使用实例时，按已保存的基准恢复分辨率、DPI、CPU、内存和帧率。在游戏管理中手动启动空闲实例前、关闭后也会执行。未记录基准的项目保持不变。"
+  "plugins.ldplayer_adapter.game.config.info.config_guard.tip": "托管任务开始使用实例时，按已保存的基准恢复分辨率、DPI、CPU、内存和帧率。在游戏管理中手动启动空闲实例前、关闭后也会执行。未记录基准的项目保持不变。",
+  "plugins.ldplayer_adapter.game.config.creation.name.tip": "新实例的名称"
 }
