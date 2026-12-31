@@ -15,7 +15,7 @@ keywords = ["auto-mas-plugin", "auto-mas-id:ldplayer_adapter"]
 dependencies = ["auto-mas-core>=5.10.0b4,<5.11", "pillow"]
 
 [project.urls]
-Changelog = "https://github.com/AUTO-MAS-Project/auto-mas-plugin-game-ldplayer/blob/master/CHANGELOG.md"
+Changelog = "https://github.com/AUTO-MAS-Project/auto-mas-plugin-game-ldplayer/blob/main/CHANGELOG.md"
 Homepage = "https://github.com/AUTO-MAS-Project/auto-mas-plugin-game-ldplayer"
 Repository = "https://github.com/AUTO-MAS-Project/auto-mas-plugin-game-ldplayer"
 Documentation = "https://github.com/AUTO-MAS-Project/auto-mas-plugin-game-ldplayer/blob/master/README.md"
